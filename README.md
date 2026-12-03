@@ -1,8 +1,8 @@
 # Alex Yorke
 
-Previously a Senior Staff Software Engineer at Palo Alto Networks and at Microsoft.
+Previously a Senior Staff Software Engineer at Palo Alto Networks and a Software Engineer at Microsoft.
 
-I build backend and platform software, mostly in C#, Python, and TypeScript. I'm interested in debugging complex systems, safer releases, and tools that make software easier to understand, test, and operate.
+I build backend and platform software in Go, C#/.NET, Python, and TypeScript. I'm interested in debugging complex systems, safer releases, and tools that make software easier to understand, test, and operate.
 
 ## Focus areas
 
